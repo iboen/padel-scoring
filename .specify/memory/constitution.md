@@ -1,50 +1,79 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version Change: Template -> 1.0.0
+- Principles Defined:
+  - Technology Stack
+  - Code Quality and Style
+  - Testing
+  - UI/UX Principles
+  - State Management
+  - API Design
+  - Deployment
+  - Dependencies
+- Templates Checked:
+  - .specify/templates/plan-template.md (✅ Compatible)
+  - .specify/templates/spec-template.md (✅ Compatible)
+  - .specify/templates/tasks-template.md (✅ Compatible)
+- Follow-up: None
+-->
+
+# Padel Scoring Website Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Technology Stack
+*   **Frontend:** React with TypeScript, using Vite for project setup.
+*   **Styling:** Tailwind CSS for a utility-first CSS framework.
+*   **Backend:** Node.js with Express.js and TypeScript.
+*   **Database:** PostgreSQL for relational data (players, matches, tournaments).
+*   **Authentication:** JWT-based authentication.
+*   **API:** RESTful API for communication between the frontend and backend.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Code Quality and Style
+*   **Language:** All code must be written in TypeScript.
+*   **Linter:** ESLint will be used for both frontend and backend to enforce a consistent coding style. The configuration will be based on industry best practices.
+*   **Formatter:** Prettier will be used for automatic code formatting to ensure a consistent style across the entire codebase.
+*   **Naming Conventions:** All variables, functions, and classes should have clear and descriptive names.
+*   **Comments:** Code should be self-documenting. Comments should only be used to explain complex logic or the "why" behind a decision, not the "what".
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Testing
+*   **Unit Tests:** All critical functions and components must have unit tests. Jest and React Testing Library will be used for the frontend, and Jest or Mocha for the backend.
+*   **Integration Tests:** Integration tests should be written to test the interaction between different parts of the application (e.g., frontend-backend communication).
+*   **End-to-End (E2E) Tests:** E2E tests will be written to simulate user journeys and ensure the application works as expected from the user's perspective. Cypress will be used for E2E testing.
+*   **Test Coverage:** A minimum of 80% test coverage should be maintained for all new code.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### UI/UX Principles
+*   **Design:** The application should have a clean, modern, and intuitive design.
+*   **Responsiveness:** The UI must be fully responsive and work seamlessly on all screen sizes, from mobile phones to desktops.
+*   **Accessibility:** The application should be accessible to all users, following the WCAG 2.1 guidelines.
+*   **User Experience:** The user experience should be smooth and intuitive. The application should be fast and responsive to user interactions.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### State Management
+*   **Frontend:** For simple state management, React's built-in hooks (`useState`, `useContext`, `useReducer`) will be used. For more complex global state, Zustand or Redux Toolkit will be considered.
+*   **Backend:** The backend will be stateless. All state will be persisted in the database.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### API Design
+*   The API will be designed following the RESTful principles.
+*   All API endpoints should be well-documented.
+*   The API should return clear and consistent error messages.
+*   The API should be secured using JWT-based authentication.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Deployment
+*   **CI/CD:** A CI/CD pipeline will be set up using GitHub Actions to automate the testing and deployment process.
+*   **Hosting:** The frontend will be deployed to a static hosting service like Vercel or Netlify. The backend will be deployed to a cloud provider like Heroku, Render, or a similar platform.
+*   **Database:** A managed PostgreSQL service will be used for the production database.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Dependencies
+*   The use of external libraries should be minimized.
+*   All dependencies must be approved and documented.
+*   The project should have no security vulnerabilities in its dependencies. `npm audit` or a similar tool should be run regularly.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices. All development, whether by humans or AI, must adhere to these principles to ensure a high-quality, maintainable, and user-friendly application.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+*   **Amendments:** Changes to this constitution require a Pull Request, documentation of the change, and team approval.
+*   **Compliance:** All Pull Requests and code reviews must verify compliance with these principles.
+*   **Versioning:** This document follows Semantic Versioning (Major.Minor.Patch).
+
+**Version**: 1.0.0 | **Ratified**: 2025-12-13 | **Last Amended**: 2025-12-13
