@@ -1,16 +1,24 @@
 {
-    "name": "padel-scoring",
-    "version": "0.0.0",
-    "private": true,
-    "workspaces": [
-        "frontend",
-        "backend"
-    ],
-    "scripts": {
-        "dev:frontend": "npm run dev --workspace frontend",
-        "dev:backend": "npm run dev --workspace backend",
-        "build:frontend": "npm run build --workspace frontend",
-        "build:backend": "npm run build --workspace backend",
-        "start:backend": "npm run start --workspace backend"
-    }
+  "name": "padel-scoring",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "build:frontend": "npm run build --workspace frontend",
+    "build:backend": "npm run build --workspace backend",
+    "start:backend": "npm run start --workspace backend",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "typescript-eslint": "^8.49.0"
+  }
 }

@@ -5,13 +5,13 @@
 **Status**: Draft  
 **Input**: User description: "Set up a monorepo with React/Vite TypeScript frontend and Node.js/Express TypeScript backend, including required dependencies, folder structures, routing placeholders, and a health endpoint."
 
-## User Scenarios & Testing *(mandatory)*
+## User Scenarios & Testing _(mandatory)_
 
 <!--
   IMPORTANT: User stories should be PRIORITIZED as user journeys ordered by importance.
   Each user story/journey must be INDEPENDENTLY TESTABLE - meaning if you implement just ONE of them,
   you should still have a viable MVP (Minimum Viable Product) that delivers value.
-  
+
   Assign priorities (P1, P2, P3, etc.) to each story, where P1 is the most critical.
   Think of each story as a standalone slice of functionality that can be:
   - Developed independently
@@ -73,7 +73,7 @@ As a backend developer, I can run a TypeScript Express server with a health endp
 - How does the system handle install or start commands when required package managers or Node versions are not met? Surface actionable errors and document prerequisites in README.
 - What happens if frontend or backend ports are already in use? Provide clear start-time errors and allow configuring alternative ports via env or scripts.
 
-## Requirements *(mandatory)*
+## Requirements _(mandatory)_
 
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
@@ -94,7 +94,7 @@ As a backend developer, I can run a TypeScript Express server with a health endp
 - **FR-010**: Provide backend TypeScript configuration and npm scripts for development (watch/restart), build, and production start that compile sources to JavaScript.
 - **FR-011**: Implement a basic Express server entry that reads port from environment (with default), applies CORS, and exposes a `/health` endpoint returning HTTP 200 and a simple status body.
 
-### Key Entities *(include if feature involves data)*
+### Key Entities _(include if feature involves data)_
 
 - **Frontend application shell**: Represents the Vite/React TypeScript app with routing and placeholder pages; key attributes include workspace scripts, page components, and styling configuration.
 - **Backend service skeleton**: Represents the Express TypeScript server with config, middleware, routing folders, and health endpoint; key attributes include environment-driven port and server bootstrap.
@@ -105,7 +105,7 @@ As a backend developer, I can run a TypeScript Express server with a health endp
 - No database connection is required for the initial skeleton beyond installing `pg`; connection details will be added later.
 - Protected-route behavior is minimal (placeholder messaging/guards) until authentication is implemented in future work.
 
-## Success Criteria *(mandatory)*
+## Success Criteria _(mandatory)_
 
 <!--
   ACTION REQUIRED: Define measurable success criteria.
