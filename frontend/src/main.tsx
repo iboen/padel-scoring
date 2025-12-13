@@ -10,44 +10,59 @@ import NewMatchPage from './pages/NewMatchPage';
 import ScoringPage from './pages/ScoringPage';
 import './index.css';
 
-const isAuthenticated = false; // Placeholder; replace with real auth state
+import { useAuthStore } from './store';
+
+const AuthGate = ({ children }: { children: React.ReactNode }) => {
+  const _isAuthenticated = useAuthStore((s) => s.isAuthenticated);
+  const hydrate = useAuthStore((s) => s.hydrate);
+  React.useEffect(() => {
+    hydrate();
+  }, [hydrate]);
+  return <>{children}</>;
+};
 
 const App = () => (
-    <BrowserRouter>
-        <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/login" element={<LoginPage />} />
-            <Route path="/signup" element={<SignupPage />} />
-            <Route
-                path="/profile"
-                element={
-                    <ProtectedRoute isAuthenticated={isAuthenticated}>
-                        <ProfilePage />
-                    </ProtectedRoute>
-                }
-            />
-            <Route
-                path="/match/new"
-                element={
-                    <ProtectedRoute isAuthenticated={isAuthenticated}>
-                        <NewMatchPage />
-                    </ProtectedRoute>
-                }
-            />
-            <Route
-                path="/match/:id"
-                element={
-                    <ProtectedRoute isAuthenticated={isAuthenticated}>
-                        <ScoringPage />
-                    </ProtectedRoute>
-                }
-            />
-        </Routes>
-    </BrowserRouter>
+  <BrowserRouter>
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/signup" element={<SignupPage />} />
+      <Route
+        path="/profile"
+        element={
+          <AuthGate>
+            <ProtectedRoute>
+              <ProfilePage />
+            </ProtectedRoute>
+          </AuthGate>
+        }
+      />
+      <Route
+        path="/match/new"
+        element={
+          <AuthGate>
+            <ProtectedRoute>
+              <NewMatchPage />
+            </ProtectedRoute>
+          </AuthGate>
+        }
+      />
+      <Route
+        path="/match/:id"
+        element={
+          <AuthGate>
+            <ProtectedRoute>
+              <ScoringPage />
+            </ProtectedRoute>
+          </AuthGate>
+        }
+      />
+    </Routes>
+  </BrowserRouter>
 );
 
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
-    <React.StrictMode>
-        <App />
-    </React.StrictMode>,
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
 );

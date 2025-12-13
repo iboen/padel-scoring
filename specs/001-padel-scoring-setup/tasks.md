@@ -5,15 +5,15 @@
 
 ## Phase 1: Setup (Shared Infrastructure)
 
-- [X] T001 [P] Add root ignore rules for Node/Vite/build/env artifacts in `.gitignore`
-- [X] T002 [P] Create project README skeleton with title and sections in `README.md`
-- [X] T003 [P] Create workspace directories `frontend/` and `backend/` with placeholder keepers `frontend/.gitkeep` and `backend/.gitkeep`
+- [x] T001 [P] Add root ignore rules for Node/Vite/build/env artifacts in `.gitignore`
+- [x] T002 [P] Create project README skeleton with title and sections in `README.md`
+- [x] T003 [P] Create workspace directories `frontend/` and `backend/` with placeholder keepers `frontend/.gitkeep` and `backend/.gitkeep`
 
 ---
 
 ## Phase 2: Foundational (Blocking Prerequisites)
 
-- [X] T004 Create root `package.json` defining npm workspaces (`frontend`, `backend`) and root scripts delegating to workspace dev commands
+- [x] T004 Create root `package.json` defining npm workspaces (`frontend`, `backend`) and root scripts delegating to workspace dev commands
 
 **Checkpoint**: Foundation ready - user story implementation can begin
 
@@ -26,8 +26,8 @@
 
 ### Implementation for User Story 1
 
-- [X] T005 [US1] Generate root workspace lockfile by running the configured install to create `package-lock.json`
-- [X] T006 [US1] Document root install and workspace dev commands (frontend/backend) in `README.md`
+- [x] T005 [US1] Generate root workspace lockfile by running the configured install to create `package-lock.json`
+- [x] T006 [US1] Document root install and workspace dev commands (frontend/backend) in `README.md`
 
 **Checkpoint**: User Story 1 functional and independently testable
 
@@ -40,12 +40,12 @@
 
 ### Implementation for User Story 2
 
-- [X] T007 [P] [US2] Initialize Vite React TS app files in `frontend/` (`package.json`, `tsconfig.json`, `vite.config.ts`, `index.html`)
-- [X] T008 [P] [US2] Add frontend runtime deps (react, react-dom, react-router-dom, tailwindcss, autoprefixer, postcss, zustand, axios) and scripts in `frontend/package.json`
-- [X] T009 [P] [US2] Configure Tailwind/PostCSS and global styles in `frontend/tailwind.config.cjs`, `frontend/postcss.config.cjs`, `frontend/src/index.css`
-- [X] T010 [P] [US2] Scaffold `frontend/src/components/`, `frontend/src/pages/`, `frontend/src/services/`, `frontend/src/store/`, `frontend/src/assets/` with placeholder index files
-- [X] T011 [US2] Implement router and placeholder pages for required routes in `frontend/src/main.tsx` and `frontend/src/pages/*.tsx`
-- [X] T012 [US2] Add protected-route indicator/wrapper used by protected routes in `frontend/src/components/ProtectedRoute.tsx`
+- [x] T007 [P] [US2] Initialize Vite React TS app files in `frontend/` (`package.json`, `tsconfig.json`, `vite.config.ts`, `index.html`)
+- [x] T008 [P] [US2] Add frontend runtime deps (react, react-dom, react-router-dom, tailwindcss, autoprefixer, postcss, zustand, axios) and scripts in `frontend/package.json`
+- [x] T009 [P] [US2] Configure Tailwind/PostCSS and global styles in `frontend/tailwind.config.cjs`, `frontend/postcss.config.cjs`, `frontend/src/index.css`
+- [x] T010 [P] [US2] Scaffold `frontend/src/components/`, `frontend/src/pages/`, `frontend/src/services/`, `frontend/src/store/`, `frontend/src/assets/` with placeholder index files
+- [x] T011 [US2] Implement router and placeholder pages for required routes in `frontend/src/main.tsx` and `frontend/src/pages/*.tsx`
+- [x] T012 [US2] Add protected-route indicator/wrapper used by protected routes in `frontend/src/components/ProtectedRoute.tsx`
 
 **Checkpoint**: User Story 2 functional and independently testable
 
@@ -58,12 +58,12 @@
 
 ### Implementation for User Story 3
 
-- [X] T013 [P] [US3] Initialize backend Node project and TypeScript config in `backend/package.json` and `backend/tsconfig.json`
-- [X] T014 [P] [US3] Add backend runtime deps (express, pg, jsonwebtoken, bcryptjs, cors, dotenv) and dev deps (typescript, ts-node-dev, @types/*) in `backend/package.json`
-- [X] T015 [P] [US3] Scaffold backend folders with keepers `backend/src/controllers/.gitkeep`, `backend/src/routes/.gitkeep`, `backend/src/models/.gitkeep`, `backend/src/middleware/.gitkeep`, `backend/src/config/.gitkeep`, `backend/src/utils/.gitkeep`
-- [X] T016 [US3] Implement Express server entry with env-based port default, CORS, and GET `/health` returning 200 JSON in `backend/src/index.ts`
-- [X] T017 [US3] Add backend env example documenting PORT default in `backend/.env.example`
-- [X] T018 [US3] Add backend scripts for dev (`ts-node-dev src/index.ts`), build (`tsc`), and start (`node dist/index.js`) in `backend/package.json`
+- [x] T013 [P] [US3] Initialize backend Node project and TypeScript config in `backend/package.json` and `backend/tsconfig.json`
+- [x] T014 [P] [US3] Add backend runtime deps (express, pg, jsonwebtoken, bcryptjs, cors, dotenv) and dev deps (typescript, ts-node-dev, @types/\*) in `backend/package.json`
+- [x] T015 [P] [US3] Scaffold backend folders with keepers `backend/src/controllers/.gitkeep`, `backend/src/routes/.gitkeep`, `backend/src/models/.gitkeep`, `backend/src/middleware/.gitkeep`, `backend/src/config/.gitkeep`, `backend/src/utils/.gitkeep`
+- [x] T016 [US3] Implement Express server entry with env-based port default, CORS, and GET `/health` returning 200 JSON in `backend/src/index.ts`
+- [x] T017 [US3] Add backend env example documenting PORT default in `backend/.env.example`
+- [x] T018 [US3] Add backend scripts for dev (`ts-node-dev src/index.ts`), build (`tsc`), and start (`node dist/index.js`) in `backend/package.json`
 
 **Checkpoint**: User Story 3 functional and independently testable
 
@@ -71,8 +71,8 @@
 
 ## Phase 6: Polish & Cross-Cutting Concerns
 
-- [X] T019 [P] Document quickstart with verified install/run steps and port defaults in `specs/001-padel-scoring-setup/quickstart.md`
-- [X] T020 [P] Refresh `README.md` with final command summary and link to quickstart after completing all stories
+- [x] T019 [P] Document quickstart with verified install/run steps and port defaults in `specs/001-padel-scoring-setup/quickstart.md`
+- [x] T020 [P] Refresh `README.md` with final command summary and link to quickstart after completing all stories
 
 ---
 

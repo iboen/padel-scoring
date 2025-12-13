@@ -29,7 +29,7 @@ Set up a monorepo foundation with npm workspaces that bootstraps a Vite React Ty
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+_GATE: Must pass before Phase 0 research. Re-check after Phase 1 design._
 
 Constitution file is placeholder with no enforceable principles; no blocking gates identified. Proceeding with standard quality expectations (clarity, testability noted; testing framework still needs selection).
 
@@ -48,6 +48,7 @@ specs/001-padel-scoring-setup/
 ```
 
 ### Source Code (repository root)
+
 <!--
   ACTION REQUIRED: Replace the placeholder tree below with the concrete layout
   for this feature. Delete unused options and expand the chosen structure with
